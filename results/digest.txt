@@ -1,0 +1,11 @@
+Week starting 2026-12-07 compared with week starting 2026-11-30.
+5 changes passed the noise check out of 572 tracked cells (120 had enough data to test; false discovery rate held at 10%).
+
+- Perplexity · Maid agencies · brand_0407: visibility rose from 20% to 54% (+34 pts, 95% CI 21 to 47 pts, q 0.003). Named in 7 of 35 answers last week and 19 of 35 this week.
+- Perplexity · Tuition centres · brand_0204: visibility fell from 40% to 6% (-34 pts, 95% CI -45 to -20 pts, q 0.003). Named in 14 of 35 answers last week and 2 of 35 this week.
+- ChatGPT · Car workshops · brand_0054: visibility rose from 20% to 49% (+29 pts, 95% CI 13 to 44 pts, q 0.012). Named in 7 of 35 answers last week and 17 of 35 this week.
+- ChatGPT · Law firms · brand_0944: visibility fell from 20% to 0% (-20 pts, 95% CI -25 to -9 pts, q 0.012). Named in 7 of 35 answers last week and 0 of 35 this week.
+- Perplexity · Aesthetic clinics · brand_0850: visibility fell from 51% to 20% (-31 pts, 95% CI -43 to -15 pts, q 0.015). Named in 18 of 35 answers last week and 7 of 35 this week.
+
+Watched, but not enough data to call:
+- ChatGPT · Accounting firms · brand_0108: 17% then 29% (+12 pts), within noise. To detect a 10-pt move, run each prompt 6 times a day or track 29 prompts.

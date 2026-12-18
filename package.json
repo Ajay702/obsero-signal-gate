@@ -1,0 +1,13 @@
+{
+  "name": "signal-gate-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calibrated change detection for AI visibility (unofficial demo). Python stdlib engine; static report.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "python3 -m signalgate report && python3 -m http.server 5173 --directory site",
+    "build": "python3 -m signalgate showcase && python3 -m signalgate report",
+    "test": "python3 -m unittest discover -s tests -t .",
+    "eval": "python3 -m signalgate eval --pairs 500"
+  }
+}

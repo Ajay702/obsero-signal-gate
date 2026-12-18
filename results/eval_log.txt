@@ -1,0 +1,56 @@
+
+572 tracked cells, 500 week pairs per scenario, seed 20261218
+
+A/A (nothing changed)                          false alerts/week   weeks with any false alert
+  Naive rule: |change| >= 10 pts                   39.13 [38.45, 39.82]   100.0%
+  Unadjusted Wilson test (pooled, 95%)              3.59 [3.41, 3.76]    97.6%
+  Stratified exact test, no FDR control (p < 0.0   13.38 [12.98, 13.78]    99.8%
+  Gate, exact p (no mid-p)                          0.04 [0.02, 0.06]     3.6%
+  Gate: stratified mid-p test + filter + BH (q =    0.06 [0.03, 0.08]     5.2%
+
+Injected moves                                  recall           precision        FDR
+ d10 (500 pairs), 10 moves per week
+  Naive rule: |change| >= 10 pts                  49.5%    11.5%    88.2%
+  Unadjusted Wilson test (pooled, 95%)            12.8%    26.6%    71.9%
+  Stratified exact test, no FDR control (p < 0.0  27.2%    17.3%    82.2%
+  Gate, exact p (no mid-p)                         0.6%    53.4%     4.5%
+  Gate: stratified mid-p test + filter + BH (q =   0.9%    51.1%     6.9%
+ d20 (500 pairs), 10 moves per week
+  Naive rule: |change| >= 10 pts                  90.2%    18.8%    80.8%
+  Unadjusted Wilson test (pooled, 95%)            55.4%    61.6%    36.2%
+  Stratified exact test, no FDR control (p < 0.0  69.5%    34.2%    64.5%
+  Gate, exact p (no mid-p)                        17.1%    94.9%     2.8%
+  Gate: stratified mid-p test + filter + BH (q =  23.4%    91.7%     5.1%
+ d30 (500 pairs), 10 moves per week
+  Naive rule: |change| >= 10 pts                  99.0%    20.8%    78.7%
+  Unadjusted Wilson test (pooled, 95%)            87.2%    71.5%    26.9%
+  Stratified exact test, no FDR control (p < 0.0  92.8%    41.7%    56.8%
+  Gate, exact p (no mid-p)                        59.2%    96.8%     2.5%
+  Gate: stratified mid-p test + filter + BH (q =  68.2%    94.2%     4.7%
+ d20_r2 (100 pairs), 10 moves per week
+  Naive rule: |change| >= 10 pts                  97.1%    42.5%    56.0%
+  Unadjusted Wilson test (pooled, 95%)            87.8%    60.0%    38.1%
+  Stratified exact test, no FDR control (p < 0.0  93.6%    33.6%    65.1%
+  Gate, exact p (no mid-p)                        63.2%    95.2%     3.8%
+  Gate: stratified mid-p test + filter + BH (q =  67.8%    92.9%     5.5%
+ d20_r3 (100 pairs), 10 moves per week
+  Naive rule: |change| >= 10 pts                  98.7%    78.6%    19.9%
+  Unadjusted Wilson test (pooled, 95%)            98.1%    62.7%    35.5%
+  Stratified exact test, no FDR control (p < 0.0  99.5%    33.9%    64.8%
+  Gate, exact p (no mid-p)                        84.6%    95.4%     4.0%
+  Gate: stratified mid-p test + filter + BH (q =  89.5%    92.6%     6.6%
+
+95% interval coverage of the 10-run truth (target 95%)
+  eb          94.1% [94.1, 94.2]   10-30%: 94.2%  30% and up: 92.0%  under 10%: 94.9%
+  wilson      98.4% [98.4, 98.4]   10-30%: 98.8%  30% and up: 99.9%  under 10%: 96.9%
+  bootstrap   87.2% [87.1, 87.3]   10-30%: 86.4%  30% and up: 86.9%  under 10%: 88.7%
+
+Average position, A/A: naive 'moved >= 1 place' 125.2/week; gate 0.00/week
+
+Runs-needed calculator check (20-pt move, alpha 0.05, promised 80% power)
+  theta   20%  2 runs/day  measured power 100%
+  theta   30%  2 runs/day  measured power 100%
+  theta   58%  1 runs/day  measured power 72%
+  theta   40%  1 runs/day  measured power 90%
+
+wrote /Users/ajayraghav/fundscout/data/demos/obsero/results/eval.json in 295.4 s

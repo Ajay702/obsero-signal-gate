@@ -1,0 +1,34 @@
+[
+ {
+  "cell": "aesthetic/perplexity/brand_0850",
+  "true_change": -0.3
+ },
+ {
+  "cell": "maid/perplexity/brand_0407",
+  "true_change": 0.3
+ },
+ {
+  "cell": "tuition/perplexity/brand_0204",
+  "true_change": -0.3
+ },
+ {
+  "cell": "car/chatgpt/brand_0054",
+  "true_change": 0.2
+ },
+ {
+  "cell": "lawyer/chatgpt/brand_0944",
+  "true_change": -0.2
+ },
+ {
+  "cell": "tuition/chatgpt/brand_0555",
+  "true_change": 0.2
+ },
+ {
+  "cell": "aesthetic/chatgpt/brand_1017",
+  "true_change": 0.1
+ },
+ {
+  "cell": "interior/chatgpt/brand_0592",
+  "true_change": -0.1
+ }
+]
